@@ -1,0 +1,3 @@
+/home/debian/TechSec/build/CMakeFiles/lfsr_scrambler.dir
+/home/debian/TechSec/build/CMakeFiles/edit_cache.dir
+/home/debian/TechSec/build/CMakeFiles/rebuild_cache.dir
